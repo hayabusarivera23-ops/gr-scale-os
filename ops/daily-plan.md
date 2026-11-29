@@ -1,6 +1,9 @@
-# 2026-11-28
+# 2026-11-29
 
-Saturday = mat work + core. 10 min warm-up (jog, hips, shoulders), 20 min drilling (shots, sprawls, stand-ups), 3-4 rounds of 3 min live or hard shadow wrestling, then core: plank 3x45s, leg raises 3x12, Russian twists 3x20. Legs heavy from Friday power? Cut live rounds to 2 and drill sharp instead.
-Food: eggs + oatmeal, chicken/rice lunch, PB sandwich + banana snack, turkey leftovers or beef + potatoes dinner, milk/shake before bed — ~3,000 cal, 150g protein, creatine 5g.
-Weigh in this morning and log it. Finish a full gallon of water.
+Sunday = rest day, no lifting. 10 min mobility this morning (hips, hamstrings, shoulders). Practice 2-4p. 5 min stretch after, then lay out gear for Monday lower.
+
+Food: eggs + toast + milk breakfast, chicken/rice lunch, PB sandwich + banana before practice, big dinner with meat + carbs, Greek yogurt or shake before bed. About 3,000 cal, 150g protein. Creatine 5g.
+
+Weigh-in this morning (target 144-148). Water: one gallon by end of day, sip before practice.
+
 Reply with how you slept / feel / what you did — I'll adjust and remember.
