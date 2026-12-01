@@ -1,9 +1,9 @@
-# 2026-11-30
+# 2026-12-01
 
-Lower body today. 10 min warm-up, squats 4x6, RDLs 3x8, walking lunges 3x10/leg, calves 3x15, plank 3x45s. Legs heavy from Sunday practice? Drop one squat set and keep form clean.
+Tuesday: skill + mobility, keep it light after Monday legs. 20 min mobility (hips, hamstrings, shoulders), then 15 min shadow drilling: stance, motion, shots, sprawls. No lifting. Practice 6-8p.
 
-Food: eggs + toast + milk, chicken + rice at lunch, PB sandwich + banana snack, meat + carbs at dinner, yogurt or shake before bed. About 3,000 cal and 150g protein. Creatine 5g.
+Food (~3,000 cal, 150g protein): eggs + toast + milk breakfast, chicken + rice lunch, PB sandwich + banana at 4:30 before practice, meat + carbs dinner, yogurt or shake before bed. Creatine 5g.
 
-Weigh in this morning (target 144-148) and finish a gallon of water by tonight.
+Weigh in this morning (goal 144-148). Finish your water gallon by practice.
 
 Reply with how you slept / feel / what you did — I'll adjust and remember.
