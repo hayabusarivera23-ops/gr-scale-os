@@ -1,9 +1,9 @@
-# 2026-12-01
+# 2026-12-02
 
-Tuesday: skill + mobility, keep it light after Monday legs. 20 min mobility (hips, hamstrings, shoulders), then 15 min shadow drilling: stance, motion, shots, sprawls. No lifting. Practice 6-8p.
+Wednesday = upper body. 10 min warm-up (band pull-aparts, push-ups, arm circles), then bench 4x6, rows 4x8, overhead press 3x8, pull-ups 3x max, curls + face pulls 2x12. Leave 1-2 reps in the tank every set.
 
-Food (~3,000 cal, 150g protein): eggs + toast + milk breakfast, chicken + rice lunch, PB sandwich + banana at 4:30 before practice, meat + carbs dinner, yogurt or shake before bed. Creatine 5g.
+Food: eggs/toast/milk breakfast, chicken + rice lunch, PB sandwich + banana snack, meat + carbs dinner, yogurt or shake before bed. About 3,000 cal and 150g protein, plus creatine 5g.
 
-Weigh in this morning (goal 144-148). Finish your water gallon by practice.
+Weigh in this morning (aim 144-148) and finish a gallon of water today.
 
 Reply with how you slept / feel / what you did — I'll adjust and remember.
