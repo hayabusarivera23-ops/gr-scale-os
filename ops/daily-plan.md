@@ -1,9 +1,9 @@
-# 2026-12-02
+# 2026-12-03
 
-Wednesday = upper body. 10 min warm-up (band pull-aparts, push-ups, arm circles), then bench 4x6, rows 4x8, overhead press 3x8, pull-ups 3x max, curls + face pulls 2x12. Leave 1-2 reps in the tank every set.
+Recovery day: 10 min mobility (hips, hamstrings, shoulders), 15-20 min easy walk, 5 min foam roll. No lifting after yesterday's upper. Practice 6-8p.
 
-Food: eggs/toast/milk breakfast, chicken + rice lunch, PB sandwich + banana snack, meat + carbs dinner, yogurt or shake before bed. About 3,000 cal and 150g protein, plus creatine 5g.
+Food: eggs/toast/milk, chicken + rice lunch, PB sandwich + banana at 4:30, meat + carbs dinner, yogurt or shake before bed. ~3,000 cal, 150g protein, creatine 5g.
 
-Weigh in this morning (aim 144-148) and finish a gallon of water today.
+Weigh in this morning (target 144-148) and finish your water gallon by practice.
 
 Reply with how you slept / feel / what you did — I'll adjust and remember.
